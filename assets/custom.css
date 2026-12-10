@@ -30,6 +30,6 @@ div.stButton > button[kind="primary"] {
     padding: 1.25rem 0 0.75rem;
     border-top: 1px solid #dbe3ef;
     color: #64748b;
-    text-align: center;
+    text-align: right;
     font-size: 0.9rem;
 }

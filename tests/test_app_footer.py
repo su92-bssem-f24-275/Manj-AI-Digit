@@ -7,12 +7,12 @@ class AppFooterTests(unittest.TestCase):
     def test_developer_credit_is_rendered_after_navigation(self) -> None:
         app = AppTest.from_file("app.py").run(timeout=60)
         self.assertTrue(
-            any("Developed by Mohsin Manj" in str(item.value) for item in app.markdown)
+            any("Developed By Mohsin Manj" in str(item.value) for item in app.markdown)
         )
 
         app.radio[0].set_value("About Project").run(timeout=60)
         self.assertTrue(
-            any("Developed by Mohsin Manj" in str(item.value) for item in app.markdown)
+            any("Developed By Mohsin Manj" in str(item.value) for item in app.markdown)
         )
 
 

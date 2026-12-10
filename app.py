@@ -322,7 +322,7 @@ model quantization, and deployment behind an authenticated service.
 
 def render_footer() -> None:
     st.markdown(
-        '<div class="app-footer">Developed by Mohsin Manj</div>',
+        '<div class="app-footer">Developed By Mohsin Manj</div>',
         unsafe_allow_html=True,
     )
 
