@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -349,6 +350,14 @@ def main() -> None:
         st.caption("MNIST · CNN · Local application")
         st.sidebar.write("TensorFlow:", tf.__version__)
         st.sidebar.write("Keras:", keras.__version__)
+        model_file = Path(MODEL_PATH)
+        st.sidebar.write("Model path:", str(model_file.resolve()))
+        st.sidebar.write("Model exists:", model_file.is_file())
+
+        if model_file.is_file():
+            st.sidebar.write("Model size:", model_file.stat().st_size)
+            model_hash = hashlib.sha256(model_file.read_bytes()).hexdigest()
+            st.sidebar.write("Model SHA256:", model_hash)
 
     if page == "Home Dashboard":
         home_page(metrics)
