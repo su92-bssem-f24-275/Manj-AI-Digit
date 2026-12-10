@@ -1,0 +1,35 @@
+/* Small visual layer; Streamlit retains its accessible controls and layout. */
+.stApp {
+    background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+    color: #172033;
+}
+
+[data-testid="stSidebar"] {
+    background: #111827;
+}
+
+[data-testid="stSidebar"] * {
+    color: #f8fafc;
+}
+
+[data-testid="stMetric"] {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+div.stButton > button[kind="primary"] {
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.app-footer {
+    margin-top: 2rem;
+    padding: 1.25rem 0 0.75rem;
+    border-top: 1px solid #dbe3ef;
+    color: #64748b;
+    text-align: center;
+    font-size: 0.9rem;
+}
