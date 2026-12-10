@@ -67,7 +67,7 @@ def show_training_requirement() -> None:
 
 
 def home_page(metrics: dict[str, object] | None) -> None:
-    st.title("AI-Based Handwritten Digit Recognition")
+    st.title("AI Handwritten Digit Recognition - Updated")
     st.write(
         "Recognize handwritten digits from 0 to 9 using a Convolutional Neural "
         "Network trained on the MNIST dataset."
