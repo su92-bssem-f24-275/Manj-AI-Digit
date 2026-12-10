@@ -7,7 +7,9 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import keras
 import streamlit as st
+import tensorflow as tf
 from PIL import Image
 from streamlit_drawable_canvas import st_canvas
 
@@ -345,6 +347,8 @@ def main() -> None:
             ],
         )
         st.caption("MNIST · CNN · Local application")
+        st.sidebar.write("TensorFlow:", tf.__version__)
+        st.sidebar.write("Keras:", keras.__version__)
 
     if page == "Home Dashboard":
         home_page(metrics)
